@@ -10,6 +10,12 @@
             "value" : "%@ ديسيبل"
           }
         },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ dB"
+          }
+        },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
@@ -145,6 +151,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "%@%%"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %%"
           }
         },
         "da" : {
@@ -606,6 +618,12 @@
             "value" : "Livello Batteria"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterinivå"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -839,12 +857,6 @@
             "value" : "Connected"
           }
         },
-        "ce" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Connected"
-          }
-        },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
@@ -891,6 +903,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Connesso"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tilkoblet"
           }
         },
         "nb-NO" : {
@@ -982,12 +1000,6 @@
             "value" : "Connecting"
           }
         },
-        "ce" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Connecting"
-          }
-        },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1034,6 +1046,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "In fase di Connessione"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tilkobler"
           }
         },
         "nb-NO" : {
@@ -1205,8 +1223,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Connection LED"
+            "state" : "translated",
+            "value" : "LED conectare"
           }
         },
         "ru" : {
@@ -1593,7 +1611,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verbinding vibraties"
+            "value" : "Verbinding trilling"
           }
         },
         "pl" : {
@@ -1947,12 +1965,6 @@
             "value" : "Disconnected"
           }
         },
-        "ce" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disconnected"
-          }
-        },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1999,6 +2011,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Disconnesso"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frakoblet"
           }
         },
         "nb-NO" : {
@@ -2307,8 +2325,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Find Device"
+            "state" : "translated",
+            "value" : "Căutați dispozitivul"
           }
         },
         "ru" : {
@@ -2362,6 +2380,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "البرنامج الثابت"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firmware"
           }
         },
         "da" : {
@@ -2501,6 +2525,12 @@
             "value" : "Frequency"
           }
         },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frekvence"
+          }
+        },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2636,6 +2666,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Get RileyLink Statistics"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Získat statistiky RileyLink"
           }
         },
         "da" : {
@@ -2775,6 +2811,12 @@
             "value" : "Get Statistics…"
           }
         },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Získávám statistiky…"
+          }
+        },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2832,7 +2874,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Statistieken ophalen..."
+            "value" : "Statistieken ophalen…"
           }
         },
         "pl" : {
@@ -2910,6 +2952,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Lighten Red LED"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rozsvícení červené LED diody"
           }
         },
         "da" : {
@@ -2992,8 +3040,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Lighten Red LED"
+            "state" : "translated",
+            "value" : "Aprindeți LED roșu"
           }
         },
         "ru" : {
@@ -3047,6 +3095,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Lighten Yellow LED"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rozsvícení žluté LED diody"
           }
         },
         "da" : {
@@ -3129,8 +3183,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Lighten Yellow LED"
+            "state" : "translated",
+            "value" : "Aprindeți LED galben"
           }
         },
         "ru" : {
@@ -3184,6 +3238,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Low Battery Alert"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upozornění na vybitou baterii"
           }
         },
         "da" : {
@@ -3243,7 +3303,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alarm: batterij bijna leeg"
+            "value" : "Batterij bijna leeg alarm"
           }
         },
         "pl" : {
@@ -3321,6 +3381,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "الاسم"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Název"
           }
         },
         "da" : {
@@ -3508,6 +3574,12 @@
             "value" : "Spento"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Av"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3645,6 +3717,12 @@
             "value" : "Acceso"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "På"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3732,6 +3810,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "RileyLink allows for communication with the pump over Bluetooth Low Energy."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RileyLink umožňuje komunikaci s pumpou přes Bluetooth Low Energy."
           }
         },
         "da" : {
@@ -3871,6 +3955,12 @@
             "value" : "Signal Strength"
           }
         },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Síla signálu"
+          }
+        },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4006,6 +4096,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Test Commands"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Testovací příkazy"
           }
         },
         "da" : {
@@ -4145,6 +4241,12 @@
             "value" : "Test Vibration"
           }
         },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibrační test"
+          }
+        },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4202,7 +4304,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Test vibraties"
+            "value" : "Test trillingen"
           }
         },
         "pl" : {
@@ -4282,6 +4384,12 @@
             "value" : "Toggle Diagnostic LEDs"
           }
         },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepínání diagnostických LED"
+          }
+        },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4339,7 +4447,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schakelen tussen diagnostische LED's"
+            "value" : "Tokkel de diagnostische LED's"
           }
         },
         "pl" : {
@@ -4362,8 +4470,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Toggle Diagnostic LEDs"
+            "state" : "translated",
+            "value" : "Comutați diagnosticare LED"
           }
         },
         "ru" : {
@@ -4417,6 +4525,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Updating diagnostic LEDs mode"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualizace režimu diagnostických LED"
           }
         },
         "da" : {
@@ -4499,8 +4613,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Updating diagnostic LEDs mode"
+            "state" : "translated",
+            "value" : "Actualizarea modului de diagnostic LED"
           }
         },
         "ru" : {
@@ -4554,6 +4668,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Uptime"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doba provozu"
           }
         },
         "da" : {
@@ -4691,6 +4811,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Voltage"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Napětí"
           }
         },
         "da" : {
